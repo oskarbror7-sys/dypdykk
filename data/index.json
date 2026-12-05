@@ -1,0 +1,2866 @@
+{
+ "datasets": [
+  {
+   "id": "alpinister",
+   "q": "Nevn en alpinist",
+   "norsk": false,
+   "n": 4552,
+   "v": "20261203225305",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/alpinister.json",
+   "from": 1
+  },
+  {
+   "id": "animasjonsfilmer",
+   "q": "Nevn en animasjonsfilm",
+   "norsk": false,
+   "n": 1795,
+   "v": "20261203225349",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/animasjonsfilmer.json",
+   "from": 19
+  },
+  {
+   "id": "arkitekter",
+   "q": "Nevn en arkitekt",
+   "norsk": false,
+   "n": 5737,
+   "v": "20261203225723",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/arkitekter.json",
+   "from": 19
+  },
+  {
+   "id": "artister",
+   "q": "Nevn en sanger eller artist",
+   "norsk": false,
+   "n": 23236,
+   "v": "20261204101951",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/artister.json",
+   "from": 1
+  },
+  {
+   "id": "astronauter",
+   "q": "Nevn en astronaut eller kosmonaut",
+   "norsk": false,
+   "n": 886,
+   "v": "20261203230715",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/astronauter.json",
+   "from": 1
+  },
+  {
+   "id": "aviser",
+   "q": "Nevn en norsk avis",
+   "norsk": true,
+   "n": 822,
+   "v": "20261203230753",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/aviser.json",
+   "from": 1
+  },
+  {
+   "id": "ballondor",
+   "q": "Nevn en vinner av Ballon d'Or",
+   "norsk": false,
+   "n": 51,
+   "v": "20261203231000",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/ballondor.json",
+   "from": 19
+  },
+  {
+   "id": "band",
+   "q": "Nevn et band eller en musikkgruppe",
+   "norsk": false,
+   "n": 14475,
+   "v": "20261203231327",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/band.json",
+   "from": 1
+  },
+  {
+   "id": "basketballspillere",
+   "q": "Nevn en basketballspiller",
+   "norsk": false,
+   "n": 15506,
+   "v": "20261203231544",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/basketballspillere.json",
+   "from": 1
+  },
+  {
+   "id": "bilmerker",
+   "q": "Nevn et bilmerke",
+   "norsk": false,
+   "n": 3570,
+   "v": "20261203231620",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/bilmerker.json",
+   "from": 1
+  },
+  {
+   "id": "bilmodeller",
+   "q": "Nevn en bilmodell",
+   "norsk": false,
+   "n": 3144,
+   "v": "20261203231701",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/bilmodeller.json",
+   "from": 19
+  },
+  {
+   "id": "boker",
+   "q": "Nevn en bok, roman eller et skuespill (tittel)",
+   "norsk": false,
+   "n": 6076,
+   "v": "20261204102028",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/boker.json",
+   "from": 1
+  },
+  {
+   "id": "boksere",
+   "q": "Nevn en bokser",
+   "norsk": false,
+   "n": 5028,
+   "v": "20261203231829",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/boksere.json",
+   "from": 1
+  },
+  {
+   "id": "brettspill",
+   "q": "Nevn et brettspill",
+   "norsk": false,
+   "n": 1026,
+   "v": "20261203231856",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/brettspill.json",
+   "from": 19
+  },
+  {
+   "id": "britiske-byer",
+   "q": "Nevn en by i Storbritannia",
+   "norsk": false,
+   "n": 1600,
+   "v": "20261203231949",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/britiske-byer.json",
+   "from": 19
+  },
+  {
+   "id": "britiske-statsministre",
+   "q": "Nevn en britisk statsminister",
+   "norsk": false,
+   "n": 60,
+   "v": "20261203231959",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/britiske-statsministre.json",
+   "from": 1
+  },
+  {
+   "id": "cl-vinnere",
+   "q": "Nevn en klubb som har vunnet Champions League eller Europacupen",
+   "norsk": false,
+   "n": 25,
+   "v": "20261203232005",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 3,
+   "file": "data/cl-vinnere.json",
+   "from": 19
+  },
+  {
+   "id": "cocktailer",
+   "q": "Nevn en cocktail",
+   "norsk": false,
+   "n": 281,
+   "v": "20261203232014",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/cocktailer.json",
+   "from": 1
+  },
+  {
+   "id": "delstater-usa",
+   "q": "Nevn en amerikansk delstat",
+   "norsk": false,
+   "n": 50,
+   "v": "20261203232021",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/delstater-usa.json",
+   "from": 19
+  },
+  {
+   "id": "disney-figurer",
+   "q": "Nevn en Disney-figur",
+   "norsk": false,
+   "n": 267,
+   "v": "20261203232136",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/disney-figurer.json",
+   "from": 19
+  },
+  {
+   "id": "eddik",
+   "q": "Nevn en type eddik",
+   "norsk": false,
+   "n": 38,
+   "v": "20261119091249",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Mat",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 3,
+   "file": "data/eddik.json",
+   "from": 19
+  },
+  {
+   "id": "f1-forere",
+   "q": "Nevn en Formel 1-fører",
+   "norsk": false,
+   "n": 1082,
+   "v": "20261203232208",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/f1-forere.json",
+   "from": 1
+  },
+  {
+   "id": "filmer-1990",
+   "q": "Nevn en film fra 1990-tallet",
+   "norsk": false,
+   "n": 11118,
+   "v": "20261203232938",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/filmer-1990.json",
+   "from": 1
+  },
+  {
+   "id": "filmer",
+   "q": "Nevn en film",
+   "norsk": false,
+   "n": 36031,
+   "v": "20261203232732",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/filmer.json",
+   "from": 1
+  },
+  {
+   "id": "filosofer",
+   "q": "Nevn en filosof",
+   "norsk": false,
+   "n": 5109,
+   "v": "20261203233159",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/filosofer.json",
+   "from": 1
+  },
+  {
+   "id": "fjell-4000",
+   "q": "Nevn et fjell over 4000 meter",
+   "norsk": false,
+   "n": 4919,
+   "v": "20261203233314",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/fjell-4000.json",
+   "from": 1
+  },
+  {
+   "id": "flyplasser-norge",
+   "q": "Nevn en flyplass i Norge",
+   "norsk": true,
+   "n": 104,
+   "v": "20261118233533",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/flyplasser-norge.json",
+   "from": 1
+  },
+  {
+   "id": "flyselskaper",
+   "q": "Nevn et flyselskap",
+   "norsk": false,
+   "n": 3534,
+   "v": "20261203233630",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/flyselskaper.json",
+   "from": 19
+  },
+  {
+   "id": "fobier",
+   "q": "Nevn en fobi",
+   "norsk": false,
+   "n": 103,
+   "v": "20261203233636",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/fobier.json",
+   "from": 19
+  },
+  {
+   "id": "forfattere",
+   "q": "Nevn en forfatter",
+   "norsk": false,
+   "n": 13545,
+   "v": "20261204075331",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/forfattere.json",
+   "from": 1
+  },
+  {
+   "id": "fotballklubber",
+   "q": "Nevn en fotballklubb",
+   "norsk": false,
+   "n": 16039,
+   "v": "20261204024028",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/fotballklubber.json",
+   "from": 1
+  },
+  {
+   "id": "fotballspillere",
+   "q": "Nevn en fotballspiller",
+   "norsk": false,
+   "n": 225366,
+   "v": "20261205131707",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Annet",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/fotballspillere.json",
+   "from": 1
+  },
+  {
+   "id": "fotballstadioner",
+   "q": "Nevn en fotballstadion",
+   "norsk": false,
+   "n": 2571,
+   "v": "20261203234723",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/fotballstadioner.json",
+   "from": 1
+  },
+  {
+   "id": "fotballtrenere",
+   "q": "Nevn en fotballtrener",
+   "norsk": false,
+   "n": 31761,
+   "v": "20261203234958",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/fotballtrenere.json",
+   "from": 1
+  },
+  {
+   "id": "franske-byer",
+   "q": "Nevn en by i Frankrike",
+   "norsk": false,
+   "n": 2332,
+   "v": "20261203235114",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/franske-byer.json",
+   "from": 1
+  },
+  {
+   "id": "friidrettsutovere",
+   "q": "Nevn en friidrettsutøver",
+   "norsk": false,
+   "n": 8178,
+   "v": "20261203235352",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/friidrettsutovere.json",
+   "from": 19
+  },
+  {
+   "id": "fugler",
+   "q": "Nevn en fugl",
+   "norsk": false,
+   "n": 11403,
+   "v": "20261204075435",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Natur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/fugler.json",
+   "from": 1
+  },
+  {
+   "id": "fylker",
+   "q": "Nevn et norsk fylke",
+   "norsk": true,
+   "n": 15,
+   "v": "20261118222655",
+   "src": "Kilde: Statistisk sentralbyrå (KLASS, NLOD 2.0) og Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 3,
+   "file": "data/fylker.json",
+   "from": 1
+  },
+  {
+   "id": "fysikere",
+   "q": "Nevn en fysiker",
+   "norsk": false,
+   "n": 5225,
+   "v": "20261203235633",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/fysikere.json",
+   "from": 1
+  },
+  {
+   "id": "golfspillere",
+   "q": "Nevn en golfspiller",
+   "norsk": false,
+   "n": 3684,
+   "v": "20261203235746",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/golfspillere.json",
+   "from": 19
+  },
+  {
+   "id": "grunnstoffer",
+   "q": "Nevn et grunnstoff",
+   "norsk": false,
+   "n": 118,
+   "v": "20261203235801",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/grunnstoffer.json",
+   "from": 1
+  },
+  {
+   "id": "handballspillere",
+   "q": "Nevn en håndballspiller",
+   "norsk": false,
+   "n": 6145,
+   "v": "20261204000003",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/handballspillere.json",
+   "from": 1
+  },
+  {
+   "id": "harry-potter-figurer",
+   "q": "Nevn en figur fra Harry Potter",
+   "norsk": false,
+   "n": 241,
+   "v": "20261204000400",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/harry-potter-figurer.json",
+   "from": 19
+  },
+  {
+   "id": "hav",
+   "q": "Nevn et hav",
+   "norsk": false,
+   "n": 181,
+   "v": "20261204000422",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/hav.json",
+   "from": 19
+  },
+  {
+   "id": "hesteraser",
+   "q": "Nevn en hesterase",
+   "norsk": false,
+   "n": 638,
+   "v": "20261204000506",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Natur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/hesteraser.json",
+   "from": 1
+  },
+  {
+   "id": "hovedsteder",
+   "q": "Nevn en hovedstad",
+   "norsk": false,
+   "n": 205,
+   "v": "20261204000527",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/hovedsteder.json",
+   "from": 1
+  },
+  {
+   "id": "hunderaser",
+   "q": "Nevn en hunderase",
+   "norsk": false,
+   "n": 924,
+   "v": "20261204000553",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Natur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/hunderaser.json",
+   "from": 1
+  },
+  {
+   "id": "idretter",
+   "q": "Nevn en idrett",
+   "norsk": false,
+   "n": 570,
+   "v": "20261204000613",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/idretter.json",
+   "from": 1
+  },
+  {
+   "id": "instrumenter",
+   "q": "Nevn et musikkinstrument",
+   "norsk": false,
+   "n": 1566,
+   "v": "20261204000704",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/instrumenter.json",
+   "from": 1
+  },
+  {
+   "id": "ishockeyspillere",
+   "q": "Nevn en ishockeyspiller",
+   "norsk": false,
+   "n": 14306,
+   "v": "20261204024356",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/ishockeyspillere.json",
+   "from": 1
+  },
+  {
+   "id": "italienske-byer",
+   "q": "Nevn en by i Italia (kommune)",
+   "norsk": false,
+   "n": 7825,
+   "v": "20261204001117",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/italienske-byer.json",
+   "from": 1
+  },
+  {
+   "id": "japanske-byer",
+   "q": "Nevn en by i Japan",
+   "norsk": false,
+   "n": 318,
+   "v": "20261204001441",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/japanske-byer.json",
+   "from": 19
+  },
+  {
+   "id": "katteraser",
+   "q": "Nevn en katterase",
+   "norsk": false,
+   "n": 136,
+   "v": "20261204001652",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Natur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/katteraser.json",
+   "from": 1
+  },
+  {
+   "id": "kjemikere",
+   "q": "Nevn en kjemiker",
+   "norsk": false,
+   "n": 2339,
+   "v": "20261204001845",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/kjemikere.json",
+   "from": 19
+  },
+  {
+   "id": "komikere",
+   "q": "Nevn en komiker",
+   "norsk": false,
+   "n": 3516,
+   "v": "20261204001957",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/komikere.json",
+   "from": 19
+  },
+  {
+   "id": "kommuner",
+   "q": "Nevn en norsk kommune",
+   "norsk": true,
+   "n": 357,
+   "v": "20261204192533",
+   "src": "Kilde: Statistisk sentralbyrå (KLASS, NLOD 2.0) og Wikidata (CC0)",
+   "cat": "Annet",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/kommuner.json",
+   "from": 1
+  },
+  {
+   "id": "komponister",
+   "q": "Nevn en komponist",
+   "norsk": false,
+   "n": 6153,
+   "v": "20261204002651",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/komponister.json",
+   "from": 1
+  },
+  {
+   "id": "kortspill",
+   "q": "Nevn et kortspill",
+   "norsk": false,
+   "n": 1286,
+   "v": "20261204002715",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/kortspill.json",
+   "from": 19
+  },
+  {
+   "id": "kriger",
+   "q": "Nevn en krig",
+   "norsk": false,
+   "n": 1126,
+   "v": "20261204024444",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Historie",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/kriger.json",
+   "from": 19
+  },
+  {
+   "id": "kunstmuseer",
+   "q": "Nevn et kunstmuseum",
+   "norsk": false,
+   "n": 1785,
+   "v": "20261204024514",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/kunstmuseer.json",
+   "from": 19
+  },
+  {
+   "id": "land-afrika",
+   "q": "Nevn et land i Afrika",
+   "norsk": false,
+   "n": 54,
+   "v": "20261204024538",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/land-afrika.json",
+   "from": 19
+  },
+  {
+   "id": "land-asia",
+   "q": "Nevn et land i Asia",
+   "norsk": false,
+   "n": 48,
+   "v": "20261204024543",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/land-asia.json",
+   "from": 19
+  },
+  {
+   "id": "land-europa",
+   "q": "Nevn et land i Europa",
+   "norsk": false,
+   "n": 54,
+   "v": "20261204024548",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/land-europa.json",
+   "from": 19
+  },
+  {
+   "id": "land-sor-amerika",
+   "q": "Nevn et land i Sør-Amerika",
+   "norsk": false,
+   "n": 12,
+   "v": "20261204024550",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 3,
+   "file": "data/land-sor-amerika.json",
+   "from": 19
+  },
+  {
+   "id": "land",
+   "q": "Nevn et land",
+   "norsk": false,
+   "n": 203,
+   "v": "20261204024533",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/land.json",
+   "from": 1
+  },
+  {
+   "id": "langrenn",
+   "q": "Nevn en norsk langrennsløper",
+   "norsk": true,
+   "n": 752,
+   "v": "20261204024639",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/langrenn.json",
+   "from": 1
+  },
+  {
+   "id": "maaner",
+   "q": "Nevn en måne i solsystemet",
+   "norsk": false,
+   "n": 318,
+   "v": "20261204024656",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/maaner.json",
+   "from": 19
+  },
+  {
+   "id": "malere",
+   "q": "Nevn en maler",
+   "norsk": false,
+   "n": 10338,
+   "v": "20261204024946",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/malere.json",
+   "from": 1
+  },
+  {
+   "id": "matematikere",
+   "q": "Nevn en matematiker",
+   "norsk": false,
+   "n": 4879,
+   "v": "20261204025121",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/matematikere.json",
+   "from": 19
+  },
+  {
+   "id": "merkevarer",
+   "q": "Nevn et merke (brand)",
+   "norsk": false,
+   "n": 5455,
+   "v": "20261205155956",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/merkevarer.json",
+   "from": 1
+  },
+  {
+   "id": "museer-norge",
+   "q": "Nevn et museum i Norge",
+   "norsk": true,
+   "n": 630,
+   "v": "20261204025340",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/museer-norge.json",
+   "from": 1
+  },
+  {
+   "id": "musikkfestivaler",
+   "q": "Nevn en musikkfestival",
+   "norsk": false,
+   "n": 3947,
+   "v": "20261204025413",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/musikkfestivaler.json",
+   "from": 19
+  },
+  {
+   "id": "musikksjangere",
+   "q": "Nevn en musikksjanger",
+   "norsk": false,
+   "n": 1758,
+   "v": "20261204025508",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/musikksjangere.json",
+   "from": 19
+  },
+  {
+   "id": "nettlesere",
+   "q": "Nevn en nettleser",
+   "norsk": false,
+   "n": 182,
+   "v": "20261204025514",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/nettlesere.json",
+   "from": 19
+  },
+  {
+   "id": "nobelprisvinnere",
+   "q": "Nevn en nobelprisvinner",
+   "norsk": false,
+   "n": 901,
+   "v": "20261204025619",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/nobelprisvinnere.json",
+   "from": 1
+  },
+  {
+   "id": "norske-artister",
+   "q": "Nevn en norsk sanger eller artist",
+   "norsk": true,
+   "n": 4835,
+   "v": "20261204102135",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-artister.json",
+   "from": 1
+  },
+  {
+   "id": "norske-band",
+   "q": "Nevn et norsk band",
+   "norsk": true,
+   "n": 1840,
+   "v": "20261204030113",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-band.json",
+   "from": 1
+  },
+  {
+   "id": "norske-elver",
+   "q": "Nevn en norsk elv",
+   "norsk": true,
+   "n": 2601,
+   "v": "20261204030313",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-elver.json",
+   "from": 1
+  },
+  {
+   "id": "norske-filmer",
+   "q": "Nevn en norsk film",
+   "norsk": true,
+   "n": 1339,
+   "v": "20261204030443",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-filmer.json",
+   "from": 1
+  },
+  {
+   "id": "norske-fjell",
+   "q": "Nevn et norsk fjell",
+   "norsk": true,
+   "n": 16462,
+   "v": "20261204030738",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-fjell.json",
+   "from": 1
+  },
+  {
+   "id": "norske-fjorder",
+   "q": "Nevn en norsk fjord",
+   "norsk": true,
+   "n": 1218,
+   "v": "20261204030930",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-fjorder.json",
+   "from": 19
+  },
+  {
+   "id": "norske-forfattere",
+   "q": "Nevn en norsk forfatter",
+   "norsk": true,
+   "n": 4447,
+   "v": "20261204031302",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-forfattere.json",
+   "from": 1
+  },
+  {
+   "id": "norske-fosser",
+   "q": "Nevn en norsk foss",
+   "norsk": true,
+   "n": 2412,
+   "v": "20261204031332",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-fosser.json",
+   "from": 19
+  },
+  {
+   "id": "norske-fotballklubber",
+   "q": "Nevn en norsk fotballklubb",
+   "norsk": true,
+   "n": 517,
+   "v": "20261204075733",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-fotballklubber.json",
+   "from": 1
+  },
+  {
+   "id": "norske-fotballspillere",
+   "q": "Nevn en norsk fotballspiller",
+   "norsk": true,
+   "n": 5905,
+   "v": "20261204080050",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-fotballspillere.json",
+   "from": 1
+  },
+  {
+   "id": "norske-handballspillere",
+   "q": "Nevn en norsk håndballspiller",
+   "norsk": true,
+   "n": 648,
+   "v": "20261204080129",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-handballspillere.json",
+   "from": 19
+  },
+  {
+   "id": "norske-innsjoer",
+   "q": "Nevn en norsk innsjø",
+   "norsk": true,
+   "n": 4586,
+   "v": "20261204080425",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-innsjoer.json",
+   "from": 1
+  },
+  {
+   "id": "norske-isbreer",
+   "q": "Nevn en norsk isbre",
+   "norsk": true,
+   "n": 1433,
+   "v": "20261204080504",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-isbreer.json",
+   "from": 19
+  },
+  {
+   "id": "norske-jernbanestasjoner",
+   "q": "Nevn en norsk jernbanestasjon",
+   "norsk": true,
+   "n": 436,
+   "v": "20261119001111",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-jernbanestasjoner.json",
+   "from": 19
+  },
+  {
+   "id": "norske-journalister",
+   "q": "Nevn en norsk journalist",
+   "norsk": true,
+   "n": 2714,
+   "v": "20261204080821",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-journalister.json",
+   "from": 19
+  },
+  {
+   "id": "norske-kirker",
+   "q": "Nevn en norsk kirke",
+   "norsk": true,
+   "n": 2089,
+   "v": "20261204081226",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-kirker.json",
+   "from": 19
+  },
+  {
+   "id": "norske-komikere",
+   "q": "Nevn en norsk komiker",
+   "norsk": true,
+   "n": 254,
+   "v": "20261204002746",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/norske-komikere.json",
+   "from": 19
+  },
+  {
+   "id": "norske-komponister",
+   "q": "Nevn en norsk komponist",
+   "norsk": true,
+   "n": 1524,
+   "v": "20261204081353",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-komponister.json",
+   "from": 19
+  },
+  {
+   "id": "norske-malere",
+   "q": "Nevn en norsk maler",
+   "norsk": true,
+   "n": 1977,
+   "v": "20261204081546",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-malere.json",
+   "from": 19
+  },
+  {
+   "id": "norske-nasjonalparker",
+   "q": "Nevn en norsk nasjonalpark",
+   "norsk": true,
+   "n": 51,
+   "v": "20261204081553",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/norske-nasjonalparker.json",
+   "from": 19
+  },
+  {
+   "id": "norske-oyer",
+   "q": "Nevn en norsk øy",
+   "norsk": true,
+   "n": 9355,
+   "v": "20261204081724",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-oyer.json",
+   "from": 1
+  },
+  {
+   "id": "norske-partier",
+   "q": "Nevn et norsk politisk parti",
+   "norsk": true,
+   "n": 189,
+   "v": "20261204081740",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/norske-partier.json",
+   "from": 19
+  },
+  {
+   "id": "norske-politikere",
+   "q": "Nevn en norsk politiker",
+   "norsk": true,
+   "n": 14690,
+   "v": "20261204082026",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-politikere.json",
+   "from": 1
+  },
+  {
+   "id": "norske-programledere",
+   "q": "Nevn en norsk TV-programleder",
+   "norsk": true,
+   "n": 532,
+   "v": "20261204082045",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-programledere.json",
+   "from": 19
+  },
+  {
+   "id": "norske-rappere",
+   "q": "Nevn en norsk rapper",
+   "norsk": true,
+   "n": 159,
+   "v": "20261204082056",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/norske-rappere.json",
+   "from": 19
+  },
+  {
+   "id": "norske-selskaper",
+   "q": "Nevn et norsk selskap",
+   "norsk": true,
+   "n": 2544,
+   "v": "20261204082449",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-selskaper.json",
+   "from": 1
+  },
+  {
+   "id": "norske-skuespillere",
+   "q": "Nevn en norsk skuespiller",
+   "norsk": true,
+   "n": 2672,
+   "v": "20261204082710",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-skuespillere.json",
+   "from": 1
+  },
+  {
+   "id": "norske-tv-serier",
+   "q": "Nevn en norsk TV-serie",
+   "norsk": true,
+   "n": 525,
+   "v": "20261204082747",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/norske-tv-serier.json",
+   "from": 1
+  },
+  {
+   "id": "nyhetsbyraer",
+   "q": "Nevn et nyhetsbyrå",
+   "norsk": false,
+   "n": 552,
+   "v": "20261204082756",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/nyhetsbyraer.json",
+   "from": 1
+  },
+  {
+   "id": "operaer",
+   "q": "Nevn en opera",
+   "norsk": false,
+   "n": 1065,
+   "v": "20261204082816",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/operaer.json",
+   "from": 19
+  },
+  {
+   "id": "oppdagelsesreisende",
+   "q": "Nevn en oppdagelsesreisende",
+   "norsk": false,
+   "n": 3559,
+   "v": "20261204082900",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Historie",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/oppdagelsesreisende.json",
+   "from": 19
+  },
+  {
+   "id": "oppfinnere",
+   "q": "Nevn en oppfinner",
+   "norsk": false,
+   "n": 2534,
+   "v": "20261204082938",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/oppfinnere.json",
+   "from": 1
+  },
+  {
+   "id": "orkener",
+   "q": "Nevn en ørken",
+   "norsk": false,
+   "n": 191,
+   "v": "20261204082946",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/orkener.json",
+   "from": 19
+  },
+  {
+   "id": "oscarfilmer",
+   "q": "Nevn en film som har vunnet Oscar for beste film",
+   "norsk": false,
+   "n": 97,
+   "v": "20261204083004",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/oscarfilmer.json",
+   "from": 1
+  },
+  {
+   "id": "oster-verden",
+   "q": "Nevn en ostesort",
+   "norsk": false,
+   "n": 937,
+   "v": "20261204083015",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/oster-verden.json",
+   "from": 1
+  },
+  {
+   "id": "pastatyper",
+   "q": "Nevn en pastatype",
+   "norsk": false,
+   "n": 196,
+   "v": "20261204083023",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Mat",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/pastatyper.json",
+   "from": 19
+  },
+  {
+   "id": "paver",
+   "q": "Nevn en pave",
+   "norsk": false,
+   "n": 269,
+   "v": "20261204083037",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/paver.json",
+   "from": 1
+  },
+  {
+   "id": "pixar-figurer",
+   "q": "Nevn en Pixar-figur",
+   "norsk": false,
+   "n": 59,
+   "v": "20261202060107",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/pixar-figurer.json",
+   "from": 19
+  },
+  {
+   "id": "programmeringssprak",
+   "q": "Nevn et programmeringsspråk",
+   "norsk": false,
+   "n": 636,
+   "v": "20261204083059",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/programmeringssprak.json",
+   "from": 19
+  },
+  {
+   "id": "rappere",
+   "q": "Nevn en rapper",
+   "norsk": false,
+   "n": 3683,
+   "v": "20261119010544",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/rappere.json",
+   "from": 19
+  },
+  {
+   "id": "regissorer",
+   "q": "Nevn en filmregissør",
+   "norsk": false,
+   "n": 7933,
+   "v": "20261204083346",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/regissorer.json",
+   "from": 19
+  },
+  {
+   "id": "religioner",
+   "q": "Nevn en religion",
+   "norsk": false,
+   "n": 782,
+   "v": "20261204083404",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/religioner.json",
+   "from": 19
+  },
+  {
+   "id": "retter",
+   "q": "Nevn en matrett",
+   "norsk": false,
+   "n": 4243,
+   "v": "20261204083503",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Mat",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/retter.json",
+   "from": 19
+  },
+  {
+   "id": "romerske-keisere",
+   "q": "Nevn en romersk keiser",
+   "norsk": false,
+   "n": 105,
+   "v": "20261204083510",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/romerske-keisere.json",
+   "from": 1
+  },
+  {
+   "id": "sanger",
+   "q": "Nevn en sang (tittel)",
+   "norsk": false,
+   "n": 11842,
+   "v": "20261204083927",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/sanger.json",
+   "from": 1
+  },
+  {
+   "id": "selskaper-for-2000",
+   "q": "Nevn et selskap grunnlagt før 2000",
+   "norsk": false,
+   "n": 3291,
+   "v": "20261204084209",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/selskaper-for-2000.json",
+   "from": 1
+  },
+  {
+   "id": "selskaper",
+   "q": "Nevn et selskap",
+   "norsk": false,
+   "n": 9208,
+   "v": "20261204084131",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/selskaper.json",
+   "from": 1
+  },
+  {
+   "id": "simpsons-figurer",
+   "q": "Nevn en figur fra The Simpsons",
+   "norsk": false,
+   "n": 212,
+   "v": "20261204084254",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/simpsons-figurer.json",
+   "from": 19
+  },
+  {
+   "id": "sjakkapninger",
+   "q": "Nevn en sjakkåpning",
+   "norsk": false,
+   "n": 270,
+   "v": "20261204084302",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/sjakkapninger.json",
+   "from": 19
+  },
+  {
+   "id": "sjakkspillere",
+   "q": "Nevn en sjakkspiller",
+   "norsk": false,
+   "n": 7044,
+   "v": "20261204084345",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/sjakkspillere.json",
+   "from": 1
+  },
+  {
+   "id": "skihoppere",
+   "q": "Nevn en skihopper",
+   "norsk": false,
+   "n": 2540,
+   "v": "20261204084507",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/skihoppere.json",
+   "from": 1
+  },
+  {
+   "id": "skiskyttere",
+   "q": "Nevn en skiskytter",
+   "norsk": false,
+   "n": 3960,
+   "v": "20261204084610",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/skiskyttere.json",
+   "from": 1
+  },
+  {
+   "id": "skoyteloper",
+   "q": "Nevn en skøyteløper",
+   "norsk": false,
+   "n": 2105,
+   "v": "20261204084719",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/skoyteloper.json",
+   "from": 19
+  },
+  {
+   "id": "skuespillere",
+   "q": "Nevn en skuespiller",
+   "norsk": false,
+   "n": 16874,
+   "v": "20261204085227",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/skuespillere.json",
+   "from": 1
+  },
+  {
+   "id": "skyskrapere",
+   "q": "Nevn en skyskraper",
+   "norsk": false,
+   "n": 2186,
+   "v": "20261204085245",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/skyskrapere.json",
+   "from": 19
+  },
+  {
+   "id": "slag",
+   "q": "Nevn et kjent slag",
+   "norsk": false,
+   "n": 3445,
+   "v": "20261204085327",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Historie",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/slag.json",
+   "from": 19
+  },
+  {
+   "id": "slott",
+   "q": "Nevn et slott eller en borg",
+   "norsk": false,
+   "n": 4161,
+   "v": "20261119003216",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/slott.json",
+   "from": 19
+  },
+  {
+   "id": "sosiale-medier",
+   "q": "Nevn et sosialt medium",
+   "norsk": false,
+   "n": 329,
+   "v": "20261204085408",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/sosiale-medier.json",
+   "from": 19
+  },
+  {
+   "id": "spanske-byer",
+   "q": "Nevn en by i Spania",
+   "norsk": false,
+   "n": 6239,
+   "v": "20261204085456",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/spanske-byer.json",
+   "from": 19
+  },
+  {
+   "id": "spillfigurer",
+   "q": "Nevn en figur fra et videospill",
+   "norsk": false,
+   "n": 1380,
+   "v": "20261204085523",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/spillfigurer.json",
+   "from": 1
+  },
+  {
+   "id": "spillkonsoller",
+   "q": "Nevn en spillkonsoll",
+   "norsk": false,
+   "n": 374,
+   "v": "20261204085532",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/spillkonsoller.json",
+   "from": 19
+  },
+  {
+   "id": "sprak",
+   "q": "Nevn et språk",
+   "norsk": false,
+   "n": 3845,
+   "v": "20261204085637",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/sprak.json",
+   "from": 1
+  },
+  {
+   "id": "stavkirker",
+   "q": "Nevn en norsk stavkirke",
+   "norsk": true,
+   "n": 99,
+   "v": "20261204085707",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Kultur",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/stavkirker.json",
+   "from": 1
+  },
+  {
+   "id": "stjernebilder",
+   "q": "Nevn et stjernebilde",
+   "norsk": false,
+   "n": 95,
+   "v": "20261204085716",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/stjernebilder.json",
+   "from": 19
+  },
+  {
+   "id": "storbyer",
+   "q": "Nevn en by med over 100 000 innbyggere",
+   "norsk": false,
+   "n": 3207,
+   "v": "20261204085908",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/storbyer.json",
+   "from": 1
+  },
+  {
+   "id": "superhelter",
+   "q": "Nevn en superhelt",
+   "norsk": false,
+   "n": 633,
+   "v": "20261204085917",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/superhelter.json",
+   "from": 19
+  },
+  {
+   "id": "svommere",
+   "q": "Nevn en svømmer",
+   "norsk": false,
+   "n": 4943,
+   "v": "20261204090033",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/svommere.json",
+   "from": 19
+  },
+  {
+   "id": "sykdommer",
+   "q": "Nevn en sykdom",
+   "norsk": false,
+   "n": 2858,
+   "v": "20261204090134",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Vitenskap",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/sykdommer.json",
+   "from": 19
+  },
+  {
+   "id": "syklister",
+   "q": "Nevn en syklist",
+   "norsk": false,
+   "n": 15082,
+   "v": "20261204090322",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/syklister.json",
+   "from": 19
+  },
+  {
+   "id": "tennisspillere",
+   "q": "Nevn en tennisspiller",
+   "norsk": false,
+   "n": 10631,
+   "v": "20261204090449",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Sport",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/tennisspillere.json",
+   "from": 1
+  },
+  {
+   "id": "tv-kanaler",
+   "q": "Nevn en TV-kanal",
+   "norsk": false,
+   "n": 2180,
+   "v": "20261204090519",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/tv-kanaler.json",
+   "from": 19
+  },
+  {
+   "id": "tv-serier",
+   "q": "Nevn en TV-serie",
+   "norsk": false,
+   "n": 20554,
+   "v": "20261204090657",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/tv-serier.json",
+   "from": 1
+  },
+  {
+   "id": "tyske-byer",
+   "q": "Nevn en by i Tyskland",
+   "norsk": false,
+   "n": 2095,
+   "v": "20261204090819",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/tyske-byer.json",
+   "from": 1
+  },
+  {
+   "id": "universiteter",
+   "q": "Nevn et universitet",
+   "norsk": false,
+   "n": 3231,
+   "v": "20261204090917",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/universiteter.json",
+   "from": 1
+  },
+  {
+   "id": "us-presidenter",
+   "q": "Nevn en amerikansk president",
+   "norsk": false,
+   "n": 45,
+   "v": "20261204090922",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/us-presidenter.json",
+   "from": 1
+  },
+  {
+   "id": "usa-byer",
+   "q": "Nevn en by i USA",
+   "norsk": false,
+   "n": 10102,
+   "v": "20261204091103",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/usa-byer.json",
+   "from": 1
+  },
+  {
+   "id": "valutaer",
+   "q": "Nevn en valuta",
+   "norsk": false,
+   "n": 674,
+   "v": "20261204091121",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Samfunn",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/valutaer.json",
+   "from": 1
+  },
+  {
+   "id": "verdens-elver",
+   "q": "Nevn en elv (minst 1000 km lang)",
+   "norsk": false,
+   "n": 328,
+   "v": "20261204091157",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 2,
+   "file": "data/verdens-elver.json",
+   "from": 1
+  },
+  {
+   "id": "verdens-innsjoer",
+   "q": "Nevn en innsjø (i hele verden)",
+   "norsk": false,
+   "n": 5161,
+   "v": "20261204091253",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/verdens-innsjoer.json",
+   "from": 1
+  },
+  {
+   "id": "verdens-oyer",
+   "q": "Nevn en øy (i hele verden)",
+   "norsk": false,
+   "n": 3936,
+   "v": "20261204091419",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/verdens-oyer.json",
+   "from": 1
+  },
+  {
+   "id": "verdensarv",
+   "q": "Nevn et sted på UNESCOs verdensarvliste",
+   "norsk": false,
+   "n": 1789,
+   "v": "20261204091506",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/verdensarv.json",
+   "from": 19
+  },
+  {
+   "id": "videospill",
+   "q": "Nevn et videospill",
+   "norsk": false,
+   "n": 13057,
+   "v": "20261204091646",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/videospill.json",
+   "from": 1
+  },
+  {
+   "id": "vulkaner",
+   "q": "Nevn en vulkan",
+   "norsk": false,
+   "n": 1533,
+   "v": "20261204091710",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Geografi",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/vulkaner.json",
+   "from": 1
+  },
+  {
+   "id": "youtubere",
+   "q": "Nevn en YouTuber",
+   "norsk": false,
+   "n": 1830,
+   "v": "20261204091742",
+   "src": "Kilde: Wikidata (CC0)",
+   "cat": "Underholdning",
+   "modes": [
+    "daily",
+    "endless",
+    "packs",
+    "party"
+   ],
+   "diff": 1,
+   "file": "data/youtubere.json",
+   "from": 19
+  }
+ ]
+}
